@@ -1,16 +1,28 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "bankfamily",
+  "title": "Bank Family",
+  "description": "Look up a banking name, compare possible legal institutions and follow each one into the federal register and complaint records.",
+  "category": "money",
+  "tags": [
+    "banks",
+    "brand",
+    "trade",
+    "name",
+    "OSFI",
+    "CDIC",
+    "legal",
+    "institution",
+    "trust",
+    "complaints",
+    "OBSI"
+  ],
+  "icon": "badge-check",
+  "url": "/bankfamily/",
+  "source": "https://github.com/jsdyer/bankfamily",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "mixed",
+    "detail": "OSFI institution names are checked weekly. Selected trade names are reviewed against CDIC separately."
   }
 }

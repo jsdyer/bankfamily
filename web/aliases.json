@@ -1,0 +1,20 @@
+{
+  "reviewed": "2026-12-08",
+  "source": "https://www.cdic.ca/depositors/list-of-members/",
+  "names": {
+    "Canadian Imperial Bank of Commerce": ["Simplii Financial", "CIBC", "Wood Gundy", "Renaissance"],
+    "Equitable Bank": ["EQ Bank"],
+    "Home Bank": ["Oaken Financial"],
+    "Home Trust Company": ["Oaken Financial"],
+    "Bank of Nova Scotia (The)": ["Scotiabank", "Advisor Deposit Services"],
+    "Bank of Nova Scotia Trust Company (The)": ["Advisor Deposit Services"],
+    "President's Choice Bank": ["PC Financial", "PCF"],
+    "Tangerine Bank": ["Tangerine"],
+    "Toronto-Dominion Bank (The)": ["TD Canada Trust"],
+    "TD Mortgage Corporation": ["TD Canada Trust"],
+    "National Bank of Canada": ["Motive Financial", "CWB Financial Group", "National Bank"],
+    "Laurentian Bank of Canada": ["LBC Digital"],
+    "Tru Cooperative Bank": ["Envision Financial","Island Savings","Enderby & District Financial"]
+  },
+  "shortcuts": {"Royal Bank of Canada":["RBC"],"Bank of Montreal":["BMO"],"Toronto-Dominion Bank (The)":["TD"],"Canadian Imperial Bank of Commerce":["CIBC"],"Bank of Nova Scotia (The)":["Scotia"]}
+}
