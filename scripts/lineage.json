@@ -1,0 +1,182 @@
+[
+  {
+    "year": 1901,
+    "kind": "Name change",
+    "name": "Merchants’ Bank of Halifax",
+    "to": "Royal Bank of Canada",
+    "family": "RBC",
+    "source": "https://www.rbc.com/en/about-us/history/celebrating-our-history/",
+    "note": "A new corporate name. Try searching Halifax to find this earlier name."
+  },
+  {
+    "year": 1912,
+    "kind": "Merger",
+    "name": "Traders Bank of Canada",
+    "to": "Royal Bank of Canada",
+    "family": "RBC",
+    "source": "https://www.rbc.com/en/wp-content/uploads/sites/4/2022/07/Quick-to-the-Frontier.pdf#page=169",
+    "note": "The Traders branch network joined Royal Bank."
+  },
+  {
+    "year": 1913,
+    "kind": "Acquisition",
+    "name": "Bank of New Brunswick",
+    "to": "Bank of Nova Scotia",
+    "family": "Scotiabank",
+    "source": "https://www.scotiabank.com/ca/en/about/historic-timeline.4.all.all.all.html",
+    "note": "Scotiabank purchased the New Brunswick bank."
+  },
+  {
+    "year": 1918,
+    "kind": "Merger",
+    "name": "Northern Crown Bank",
+    "to": "Royal Bank of Canada",
+    "family": "RBC",
+    "source": "https://www.rbc.com/en/wp-content/uploads/sites/4/2022/07/Quick-to-the-Frontier.pdf#page=169",
+    "note": "Northern Crown branches entered the Royal Bank network."
+  },
+  {
+    "year": 1918,
+    "kind": "Acquisition",
+    "name": "Bank of British North America",
+    "to": "Bank of Montreal",
+    "family": "BMO",
+    "source": "https://www.bmo.com/ci/files/A_History_of_the_Bank_of_Montreal_Volume_2.pdf#page=364",
+    "note": "An agreement in October joined the two networks."
+  },
+  {
+    "year": 1919,
+    "kind": "Merger",
+    "name": "Bank of Ottawa",
+    "to": "Bank of Nova Scotia",
+    "family": "Scotiabank",
+    "source": "https://www.scotiabank.com/ca/en/about/historic-timeline.4.all.all.all.html",
+    "note": "The combined bank retained the Nova Scotia name."
+  },
+  {
+    "year": 1924,
+    "kind": "Merger",
+    "name": "Banque Nationale + Banque d’Hochelaga",
+    "to": "Bank Canadian National",
+    "family": "National Bank",
+    "source": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2025/nbc-aif-agm-2025.pdf#page=6",
+    "note": "Also known as Banque Canadienne Nationale. Follow the family into 1979."
+  },
+  {
+    "year": 1925,
+    "kind": "Merger",
+    "name": "Union Bank of Canada",
+    "to": "Royal Bank of Canada",
+    "family": "RBC",
+    "source": "https://www.rbc.com/en/wp-content/uploads/sites/4/2022/07/Quick-to-the-Frontier.pdf#page=169",
+    "note": "Union Bank branches entered the Royal Bank network."
+  },
+  {
+    "year": 1955,
+    "kind": "Merger",
+    "name": "Bank of Toronto + Dominion Bank",
+    "to": "Toronto-Dominion Bank",
+    "family": "TD",
+    "source": "https://www.td.com/ca/en/about-td/corporate-profile/tds-history/historical-fast-facts",
+    "note": "The two banks combined under a new charter on February 1."
+  },
+  {
+    "year": 1961,
+    "kind": "Merger",
+    "name": "Canadian Bank of Commerce + Imperial Bank of Canada",
+    "to": "Canadian Imperial Bank of Commerce",
+    "family": "CIBC",
+    "source": "https://www.cibc.com/content/dam/about_cibc/investor_relations/pdfs/debt_info/covered_bonds/legislative/supplements/cibc-emtn-2018-base-prospectus.pdf#page=110",
+    "note": "The two institutions combined to form CIBC."
+  },
+  {
+    "year": 1979,
+    "kind": "Merger",
+    "name": "Bank Canadian National + Provincial Bank of Canada",
+    "to": "National Bank of Canada",
+    "family": "National Bank",
+    "source": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2025/nbc-aif-agm-2025.pdf#page=6",
+    "note": "The new bank combined two predecessors. One can be traced back through the 1924 event."
+  },
+  {
+    "year": 1988,
+    "kind": "Acquisition",
+    "name": "Wood Gundy Inc.",
+    "to": "Canadian Imperial Bank of Commerce",
+    "family": "CIBC",
+    "source": "https://www.cibc.com/content/dam/about_cibc/corporate_profile/cibc150-short-story-en.pdf#page=21",
+    "note": "CIBC acquired a majority interest in this investment dealer."
+  },
+  {
+    "year": 1988,
+    "kind": "Acquisition",
+    "name": "Dominion Securities",
+    "to": "Royal Bank of Canada",
+    "family": "RBC",
+    "source": "https://www.rbc.com/en/about-us/history/celebrating-our-history/our-recent-past/",
+    "note": "A securities business joined the banking group."
+  },
+  {
+    "year": 1992,
+    "kind": "Asset purchase",
+    "name": "Central Guaranty Trust",
+    "to": "Toronto-Dominion Bank",
+    "family": "TD",
+    "source": "https://www.td.com/ca/en/about-td/corporate-profile/tds-history/historical-fast-facts",
+    "note": "TD acquired assets. The CDIC record for the trust is a separate event in the same year."
+  },
+  {
+    "year": 1993,
+    "kind": "Acquisition",
+    "name": "Royal Trust",
+    "to": "Royal Bank of Canada",
+    "family": "RBC",
+    "source": "https://www.rbc.com/en/about-us/history/celebrating-our-history/our-recent-past/",
+    "note": "A trust business joined the banking group."
+  },
+  {
+    "year": 2000,
+    "kind": "Acquisition",
+    "name": "Canada Trust",
+    "to": "Toronto-Dominion Bank",
+    "family": "TD",
+    "source": "https://www.td.com/ca/en/about-td/corporate-profile/tds-history/historical-fast-facts",
+    "note": "The combination led to the TD Canada Trust retail brand."
+  },
+  {
+    "year": 2012,
+    "kind": "Acquisition",
+    "name": "ING Bank of Canada · ING DIRECT",
+    "to": "Bank of Nova Scotia",
+    "family": "Scotiabank",
+    "source": "https://www.scotiabank.com/ca/en/about/historic-timeline.23.all.all.all.html",
+    "note": "ING DIRECT became a subsidiary. Its later brand was Tangerine."
+  },
+  {
+    "year": 2014,
+    "kind": "Brand change",
+    "name": "ING DIRECT",
+    "to": "Tangerine",
+    "family": "Scotiabank",
+    "source": "https://www.tangerine.ca/fberoot/pdf/en/SRI/Simplified_Prospectus_SRI_EN.pdf#page=50",
+    "note": "The consumer brand changed after the 2012 acquisition. This year refers to the rebranding."
+  },
+  {
+    "year": 2024,
+    "kind": "Acquisition",
+    "name": "HSBC Bank Canada",
+    "to": "Royal Bank of Canada",
+    "family": "RBC",
+    "source": "https://www.rbc.com/investor-relations/acquisitions-and-divestitures.html",
+    "note": "The Canadian business joined RBC in March."
+  },
+  {
+    "year": 2025,
+    "kind": "Acquisition",
+    "name": "Canadian Western Bank",
+    "to": "National Bank of Canada",
+    "family": "National Bank",
+    "source": "https://www.nbc.ca/about-us/news-media/press-release/2025/20250203-nbc-concludes-acquisition-cwb.html",
+    "note": "The February acquisition is dated separately from any changes to customer accounts."
+  }
+]

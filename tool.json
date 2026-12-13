@@ -1,7 +1,7 @@
 {
   "id": "bankfamily",
   "title": "Bank Family",
-  "description": "Look up a banking name, compare possible legal institutions and follow each one into the federal register and complaint records.",
+  "description": "Find the institution behind a Canadian banking name. Trace mergers, acquisitions, former names and past failures in Canada and the US.",
   "category": "money",
   "tags": [
     "banks",
@@ -14,7 +14,12 @@
     "institution",
     "trust",
     "complaints",
-    "OBSI"
+    "OBSI",
+    "bank failures",
+    "bank mergers",
+    "bank history",
+    "former names",
+    "FDIC"
   ],
   "icon": "badge-check",
   "url": "/bankfamily/",
@@ -23,6 +28,6 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "OSFI institution names are checked weekly. Selected trade names are reviewed against CDIC separately."
+    "detail": "OSFI institution names are checked weekly. Selected trade names are reviewed against CDIC separately. Historical changes and CDIC and FDIC failures use dated records."
   }
 }
