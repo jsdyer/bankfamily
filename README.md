@@ -4,7 +4,7 @@ Look up a banking name, compare possible legal institutions and follow each one 
 
 <!-- coolcode:guide -->
 Try Oaken Financial to see why one brand can point to two legal issuers. Use the name on your agreement to check which institution applies.
-Open **Bank history** and follow the names that came together under TD. Compare those changes with recorded failures in Canada and the US.
+Open Bank history and follow the names that came together under TD. Compare those changes with recorded failures in Canada and the US.
 <!-- /coolcode:guide -->
 
 OSFI institution names are checked weekly. Selected trade names are reviewed against CDIC separately.
