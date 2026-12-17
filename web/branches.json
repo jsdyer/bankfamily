@@ -1,0 +1,682 @@
+{
+  "reviewed": "2026-12-17",
+  "banks": {
+    "td": {
+      "name": "Toronto-Dominion Bank (The)",
+      "label": "TD",
+      "history": "Toronto-Dominion Bank"
+    },
+    "rbc": {
+      "name": "Royal Bank of Canada",
+      "label": "RBC",
+      "history": "Royal Bank of Canada"
+    },
+    "nbc": {
+      "name": "National Bank of Canada",
+      "label": "National Bank",
+      "history": "National Bank of Canada"
+    },
+    "boc": {
+      "name": "Bank of China (Canada)",
+      "label": "Bank of China (Canada)"
+    }
+  },
+  "reports": {
+    "td25": {
+      "bank": "td",
+      "fromDate": "2024-11-01",
+      "through": "2025-10-31",
+      "url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/esg/2025-public-accountability-statement-en.pdf#page=12",
+      "closed": 14,
+      "moved": 3
+    },
+    "rbc25": {
+      "bank": "rbc",
+      "fromDate": "2024-11-01",
+      "through": "2025-10-31",
+      "url": "https://www.rbcroyalbank.com/_assets-custom/pdf/public-accountability-statement-2025.pdf#page=16",
+      "closed": 12,
+      "moved": 3
+    },
+    "rbcHSBC": {
+      "bank": "rbc",
+      "fromDate": "2024-11-01",
+      "through": "2025-10-31",
+      "url": "https://www.rbcroyalbank.com/_assets-custom/pdf/public-accountability-statement-2025.pdf#page=17",
+      "closed": 17,
+      "moved": 0,
+      "note": "RBC identifies this as a former HSBC Canada branch. RBC acquired HSBC Bank Canada in March 2024."
+    },
+    "nbc25": {
+      "bank": "nbc",
+      "fromDate": "2024-11-01",
+      "through": "2025-10-31",
+      "url": "https://www.nbc.ca/content/dam/shared/pdf/esg/17598-statement-corporate-social-responsibility-2025.pdf#page=17",
+      "closed": 23,
+      "moved": 5
+    },
+    "preston": {
+      "bank": "td",
+      "fromDate": "2025-11-07",
+      "through": "2025-11-07",
+      "closed": 1,
+      "moved": 0,
+      "url": "https://www.cambridgetoday.ca/local-news/former-preston-td-bank-being-divided-into-healthcare-practices-12683375"
+    }
+  },
+  "records": [
+    {
+      "report": "preston",
+      "kind": "closed",
+      "city": "Cambridge",
+      "province": "ON",
+      "address": "King Street East at Westminster Drive",
+      "effective": "2025-11-07",
+      "context": "TD closed its Preston branch and directed customers to an existing location at 425 Hespeler Road.",
+      "reference": "https://www.cambridgetoday.ca/local-news/former-td-bank-in-preston-hits-the-market-for-nearly-1-million-11851086"
+    },
+    {
+      "report": "td25",
+      "kind": "moved",
+      "city": "Jasper",
+      "province": "AB",
+      "address": "606 Patricia St",
+      "destination": "405A Patricia St",
+      "context": "After the wildfire, the new location had reopened for limited services by November 2024. TD says cash deposits were back by May 2025.",
+      "reference": "https://stories.td.com/ca/en/article/td-branch-jasper-alberta"
+    },
+    {
+      "report": "td25",
+      "kind": "moved",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "280 10 Street NW",
+      "destination": "417 10 Street NW"
+    },
+    {
+      "report": "td25",
+      "kind": "moved",
+      "city": "Peterborough",
+      "province": "ON",
+      "address": "830 Monaghan Road",
+      "destination": "691 Lansdowne St W Unit 1003"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1568 Fairfield Rd"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "180 Kent St Unit 100"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Windsor",
+      "province": "ON",
+      "address": "3900 Tecumseh Rd East"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Mount Pearl",
+      "province": "NL",
+      "address": "18 Centennial St"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "1305 Pembina Highway"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Gloucester",
+      "province": "ON",
+      "address": "2608 Innes Rd"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Dresden",
+      "province": "ON",
+      "address": "412 St George St",
+      "plan": "2025-06-13",
+      "context": "Local coverage later confirmed a June 2025 closure and reported plans for a youth and community centre in the building.",
+      "reference": "https://www.ccnawards.ca/2025_Canadian_Community_Newsmedia_Awards/General_Excellence/101_General_Excellence_%28A%29/First_Place_The_Herald__Thamesville__ON__1/Attachment_02.pdf#page=2",
+      "followup": "https://petrolialambtonindependent.ca/2026/05/29/dresden-bank-to-become-new-youth-centre/"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Melfort",
+      "province": "SK",
+      "address": "1121 Main St"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Teulon",
+      "province": "MB",
+      "address": "96 Main St",
+      "plan": "2025-07-25",
+      "context": "TD told local reporters that service would shift to its Selkirk branch.",
+      "reference": "https://mbnews101.ca/stonewall-tribune/info-session-to-focus-on-td-bank-closure-in-teulon/"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Rocanville",
+      "province": "SK",
+      "address": "128 Ellice St",
+      "plan": "2025-08-22",
+      "context": "TD directed customers to the branch in Yorkton.",
+      "reference": "https://www.world-spectator.com/news_story.php?id=5531"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "1950 Harvey Ave Ste 150"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Hamilton",
+      "province": "ON",
+      "address": "550 Fennell Ave East"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "St-Augustin-de-Desmaures",
+      "province": "QC",
+      "address": "278 Route 138 Local 20"
+    },
+    {
+      "report": "td25",
+      "kind": "closed",
+      "city": "Peterborough",
+      "province": "ON",
+      "address": "1096 Lansdowne St W"
+    },
+    {
+      "report": "rbc25",
+      "kind": "moved",
+      "city": "Saint John",
+      "province": "NB",
+      "address": "111 Lansdowne Ave.",
+      "destination": "24 East Point Way, Suite 200"
+    },
+    {
+      "report": "rbc25",
+      "kind": "moved",
+      "city": "Etobicoke",
+      "province": "ON",
+      "address": "270 The Kingsway",
+      "destination": "270 The Kingsway",
+      "context": "RBC lists the same street address in both columns and classifies the change as a relocation."
+    },
+    {
+      "report": "rbc25",
+      "kind": "moved",
+      "city": "Kleinburg",
+      "province": "ON",
+      "address": "8 Nashville Rd.",
+      "destination": "40 Barons St., Unit 1"
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Surrey",
+      "province": "BC",
+      "address": "1658-128 St., Unit 60"
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "4205 Dunbar St."
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "400 Main St."
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "540 Main St."
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "588 Sargent Ave.",
+      "plan": "2025-07-11",
+      "context": "Residents organized a petition before the advertised closing date.",
+      "reference": "https://theleafnews.ca/wp-content/uploads/2025/10/StreetsJULY25Digital.pdf#page=4"
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Saint John",
+      "province": "NB",
+      "address": "515 Westmorland Rd., Unit C009b"
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "St John's",
+      "province": "NL",
+      "address": "337 Freshwater Rd."
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "200 Elgin St."
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "2766 Keele St."
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "608 Yonge St."
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Vaughan",
+      "province": "ON",
+      "address": "1520 Major Mackenzie Dr., Suite 100"
+    },
+    {
+      "report": "rbc25",
+      "kind": "closed",
+      "city": "Windsor",
+      "province": "ON",
+      "address": "3854 Dougall Ave."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10250 - 101 St. NW"
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Langley",
+      "province": "BC",
+      "address": "20045 Langley Bypass"
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "White Rock",
+      "province": "BC",
+      "address": "#101 - 1405 Johnston Rd."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Etobicoke",
+      "province": "ON",
+      "address": "170 Attwell Dr."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "London",
+      "province": "ON",
+      "address": "285 King St."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Markham",
+      "province": "ON",
+      "address": "3601 Hwy. 7 E, Unit 108"
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Markham",
+      "province": "ON",
+      "address": "9275 Markham Rd."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Mississauga",
+      "province": "ON",
+      "address": "3029 Argentia Rd., Unit 101"
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Mississauga",
+      "province": "ON",
+      "address": "4550 Hurontario St."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Oakville",
+      "province": "ON",
+      "address": "275 Hays Blvd., Unit G1"
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "131 Queen St."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "111 Yonge St."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Vaughan",
+      "province": "ON",
+      "address": "9100 Jane St."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Vaughan",
+      "province": "ON",
+      "address": "7398 Yonge St."
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Woodbridge",
+      "province": "ON",
+      "address": "4500 Hwy. 7, Unit 135"
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Saint-Leonard",
+      "province": "QC",
+      "address": "5095 Jean-talon St. E"
+    },
+    {
+      "report": "rbcHSBC",
+      "kind": "closed",
+      "city": "Sherbrooke",
+      "province": "QC",
+      "address": "2785 King St. W"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10303 Jasper Avenue NW"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Bouctouche",
+      "province": "NB",
+      "address": "123 Irving Boulevard"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Clair",
+      "province": "NB",
+      "address": "775 Rue Principale"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Petit-Rocher",
+      "province": "NB",
+      "address": "557 Rue Principale"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Rogersville",
+      "province": "NB",
+      "address": "11089 Main Street"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Beauceville",
+      "province": "QC",
+      "address": "630-B Boulevard Renault"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Chicoutimi",
+      "province": "QC",
+      "address": "432 Rue Racine Est"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Lévis",
+      "province": "QC",
+      "address": "1550 Boulevard Alphonse-Desjardins"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Métabetchouan-Lac-à-la-Croix",
+      "province": "QC",
+      "address": "93 Rue Saint-André"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Montreal",
+      "province": "QC",
+      "address": "7500 Boulevard des Galeries-d'Anjou"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Montreal",
+      "province": "QC",
+      "address": "555 Chabanel West"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Montreal",
+      "province": "QC",
+      "address": "6420 Rue St-Hubert"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Montreal",
+      "province": "QC",
+      "address": "3611 Rue Notre-Dame Ouest"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Repentigny",
+      "province": "QC",
+      "address": "1124 Boulevard Iberville"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Saint-Alexandre",
+      "province": "QC",
+      "address": "433-A Rue Saint-Denis"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Saint-Césaire",
+      "province": "QC",
+      "address": "2064 Route 112"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Sainte-Martine",
+      "province": "QC",
+      "address": "305 Rue Saint-Joseph"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Saint-Henri-de-Lévis",
+      "province": "QC",
+      "address": "235 Rue Commerciale"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Saint-Léonard",
+      "province": "QC",
+      "address": "8730 Boulevard Provencher"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Vaudreuil-Dorion",
+      "province": "QC",
+      "address": "378 Boulevard Harwood"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Verchères",
+      "province": "QC",
+      "address": "639 Rue Duvernay"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Warwick",
+      "province": "QC",
+      "address": "77 Rue de l’Hôtel-de-Ville"
+    },
+    {
+      "report": "nbc25",
+      "kind": "closed",
+      "city": "Windsor",
+      "province": "QC",
+      "address": "155 Rue St-Georges"
+    },
+    {
+      "report": "nbc25",
+      "kind": "moved",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "1674 Bertram Street",
+      "destination": "1950 Cooper Road"
+    },
+    {
+      "report": "nbc25",
+      "kind": "moved",
+      "city": "Chatham",
+      "province": "ON",
+      "address": "380 St. Clair Street",
+      "destination": "902 St. Clair Street Unit 3"
+    },
+    {
+      "report": "nbc25",
+      "kind": "moved",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "355 Montreal Road",
+      "destination": "1091 St. Laurent Boulevard Unit 001A"
+    },
+    {
+      "report": "nbc25",
+      "kind": "moved",
+      "city": "Granby",
+      "province": "QC",
+      "address": "193 Rue Principale",
+      "destination": "316 Rue Denison Est"
+    },
+    {
+      "report": "nbc25",
+      "kind": "moved",
+      "city": "Quebec",
+      "province": "QC",
+      "address": "700 Rue Saint-Joseph Est",
+      "destination": "838 Rue Saint-Joseph Est"
+    }
+  ],
+  "notices": [
+    {
+      "bank": "boc",
+      "kind": "consolidation",
+      "issued": "2018-12-03",
+      "plan": "2019-04-13",
+      "address": "3265 Highway 7 East, Unit 3",
+      "city": "Markham",
+      "province": "ON",
+      "destination": "1 Bank of China Way, Markham, ON",
+      "reference": "https://www.bankofchina.com/ca/en/bocinfo/bi1/201812/t20181203_14318861.html"
+    },
+    {
+      "bank": "boc",
+      "kind": "consolidation",
+      "issued": "2016-12-21",
+      "plan": "2017-04-29",
+      "address": "4603 Kingsway, Unit 115",
+      "city": "Burnaby",
+      "province": "BC",
+      "destination": "8060 Westminster Highway, Unit 105, Richmond, BC",
+      "resume": "2017-05-01",
+      "reference": "https://www.bankofchina.com/ca/en/bocinfo/bi1/201612/t20161221_8317019.html"
+    },
+    {
+      "bank": "boc",
+      "kind": "move",
+      "issued": "2015-11-24",
+      "plan": "2016-03-26",
+      "address": "3300 Midland Avenue, Unit 33",
+      "city": "Scarborough",
+      "province": "ON",
+      "destination": "1 Bank of China Way, Markham, ON",
+      "resume": "2016-03-28",
+      "reference": "https://www.bankofchina.com/ca/en/bocinfo/bi1/201511/t20151124_5972682.html"
+    }
+  ]
+}

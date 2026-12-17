@@ -36,3 +36,28 @@
 #event-panel{position:sticky;top:1rem}
 #study input[type=search]{width:100%}
 @media(max-width:800px){.history-grid{grid-template-columns:minmax(0,1fr);gap:0}#event-panel{position:static}}
+
+/* Branch evidence and notice dates are kept in separate views. */
+#study .branch-entry{display:grid;grid-template-columns:minmax(9rem,1fr) minmax(0,2.3fr) minmax(12rem,1.35fr);gap:1.35rem;padding:1.2rem .2rem 1rem;border:0;border-top:1px solid var(--edge);border-radius:0;margin:0}
+#study .branch-entry h3,#study .branch-entry p{margin:0 0 .45rem}
+#study .branch-street{font-weight:590}
+.branch-date,.branch-evidence{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;font-size:.92rem}
+.branch-date strong{border-radius:6px;padding:.25rem .6rem;color:#81350e;background:#fff1d7}
+.moved .branch-date strong{background:#d8f1e9;color:#135344}
+.branch-entry:is(.move,.consolidation) .branch-date strong{background:#ece7fc;color:#4c3072}
+.branch-date span{font-weight:700;color:var(--primary)}
+.branch-destination{color:#135344;font-weight:620}
+.branch-evidence span{color:#405968}
+#branch-count{display:flex;gap:1rem 2.5rem;align-items:center;flex-wrap:wrap;padding:.75rem 1rem;background:var(--primary);color:white;border-radius:8px}
+#branch-count b{font-size:1.45rem;color:var(--on);margin-right:.3rem}
+@media(max-width:760px){
+ #study .branch-entry{grid-template-columns:1fr;gap:.65rem}
+ .branch-date{flex-direction:row;align-items:center;gap:.65rem;flex-wrap:wrap}
+ #branch-count{gap:.5rem 1rem;font-size:.9rem}
+ #branch-count b{font-size:1.25rem}
+ #study-tabs a{font-size:.86rem;padding:.62rem .52rem}
+}
+@media(min-width:365px) and (max-width:760px){
+ #study #branch-intro .controls-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #study #branch-intro :is(select,input){font-size:.92rem;padding-inline:.35rem}
+}

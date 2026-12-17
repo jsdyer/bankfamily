@@ -1,4 +1,4 @@
-import {$,num,el,action,link,state,saveCsv} from './explore.mjs';
+import {diaryLink,$,num,el,action,link,state,saveCsv} from './explore.mjs';
 const norm=s=>(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const FDIC='https://banks.data.fdic.gov/bankfind-suite/failures';
 export function start(data,p){
@@ -54,6 +54,8 @@ export function start(data,p){
     if(row.to){
       box.append(el('div','↓  '+(row.kind.includes('change')?'Later name':'Combined or acquiring institution'),'note'),el('h3',row.to),el('p',row.note));
       box.append(link('Find a registered name','./#'+new URLSearchParams({q:row.to})));
+      const diary=diaryLink(row.to,'history');
+      if(diary)box.append(' · ',diary);
     }else if(row.country==='us'){
       box.append(el('p',[row.city,row.region].filter(Boolean).join(', ')),el('p','FDIC failure ID '+row.id.slice(5)+(row.cert?' · Certificate '+row.cert:'')));
       if(row.bid)box.append(el('p','FDIC bidder or disposition field · '+row.bid,'story'),el('p','This field can describe how a failure was handled, including a payout. It does not establish that the bank continued under another name.','note'));

@@ -109,6 +109,12 @@ def build(root=ROOT):
         shutil.copytree(web, stage)
         index = stage / "index.html"
         page = index.read_text(encoding="utf-8")
+        if tool["id"] == "bankfamily":
+            from branches import validate
+            diary = json.loads((stage / "branches.json").read_text(encoding="utf-8"))
+            validate(diary)
+            banks = json.dumps(diary["banks"], ensure_ascii=False).replace("<", r"\u003c")
+            page = page.replace("<!-- branch-keys -->", '<script type="application/json" id="branch-keys">'+banks+'</script>')
         common = read_common_pages(root)
         links = ' · '.join(f'<a href="./{entry["slug"]}/">{escape(entry["title"])}</a>' for entry in common)
         marker = "<!-- common-use-links -->"

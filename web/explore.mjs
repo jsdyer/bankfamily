@@ -1,5 +1,10 @@
-// Keep both workspaces on one page and retain the original controls.
+// Name lookup and history share a page. The branch archive has independent filters.
 export const $ = id => document.getElementById(id);
+const branchBanks=JSON.parse($('branch-keys')?.textContent || '{}');
+export function diaryLink(name, field='name') {
+  const key=Object.keys(branchBanks).find(id=>branchBanks[id][field]===name);
+  return key ? link(branchBanks[key].label+' branch records','?view=branches&bank='+key) : null;
+}
 export const num = x => x.toLocaleString('en-CA');
 export const pct = (n,total) => total ? (100*n/total).toFixed(1)+'%' : '—';
 export function el(tag,content,cls){
@@ -55,7 +60,22 @@ async function turn(open){
     $('study').replaceChildren(el('p','The historical records could not open. Select the tab to retry.'));
   }
 }
-for(const [id,open] of [['study-link',true],['local-link',false]]){
+async function diary() {
+  $('study').hidden=false;
+  $('local-panel').hidden=true;
+  $('local-link').removeAttribute('aria-current');
+  $('branch-link').setAttribute('aria-current','page');
+  try {
+    const [response,app]=await Promise.all([fetch('./branches.json'),import('./branches.mjs')]);
+    if(!response.ok)throw Error('Missing branch edition');
+    app.start(await response.json(),options);
+  } catch(err) {
+    console.error(err);
+    $('study').replaceChildren(el('p','The branch records could not open. Select Branch diary to retry.'));
+  }
+}
+if(options.get('view')==='branches') diary();
+else for(const [id,open] of [['study-link',true],['local-link',false]]){
   $(id).onclick=e=>{
     if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
     e.preventDefault();turn(open);

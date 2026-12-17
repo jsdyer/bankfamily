@@ -72,6 +72,46 @@ with sync_playwright() as p:
             assert t.locator("article").count() >= 2
             t.fill("#q", "Simplii")
             assert "Canadian Imperial Bank" in t.inner_text("#results")
+            t.fill("#q","RBC")
+            t.set_default_timeout(5500)
+            t.click('#results a[href="?view=branches&bank=rbc"]')
+            t.wait_for_selector("#branch-count")
+            assert "29 closed" in t.inner_text("#branch-count")
+            assert t.input_value("#branch-bank")=="rbc"
+            t.fill("#branch-query","Langley")
+            assert "20045 Langley Bypass" in t.inner_text("#branch-results")
+            assert "former HSBC" in t.inner_text("#branch-results")
+            assert "Langley" not in t.url.split("#")[0]
+            t.reload()
+            t.wait_for_selector("#branch-results")
+            assert t.input_value("#branch-query")=="Langley"
+            t.click("#branch-clear")
+            t.select_option("#branch-kind","moved")
+            assert "11 relocated" in t.inner_text("#branch-count")
+            assert "405A Patricia" in t.inner_text("#branch-results")
+            t.fill("#branch-query","absentvalue")
+            assert "No records match" in t.inner_text("#branch-results")
+            t.click("#notices")
+            assert t.locator("#branch-results article").count()==3
+            assert "Apr 29, 2017" in t.inner_text("#branch-results")
+            assert not t.locator("#branch-results .closed").count()
+            assert t.evaluate("document.documentElement.scrollWidth<=innerWidth+1"), width
+            t.click("#outcomes")
+            t.click("#branch-next")
+            assert t.locator("#branch-results article").count()==24
+            t.select_option("#branch-bank","td")
+            t.locator("#study-tabs").evaluate("e=>e.scrollIntoView()")
+            t.screenshot(path=root / "browser-checks" / f"diary-{width}.png")
+            assert "Nov 7, 2025" in t.inner_text("#branch-results")
+            assert t.evaluate("document.documentElement.scrollWidth<=innerWidth+1"), width
+            t.click('#branch-more a[href*="history"]')
+            t.wait_for_selector('#event-panel a[href*="branches"]')
+            assert "TD branch records" in t.inner_text("#event-panel")
+            t.click('#event-panel a[href*="branches"]')
+            t.wait_for_selector("#branch-count")
+            t.click('#branch-more a[href*="#q="]')
+            t.wait_for_selector("#results article")
+            assert t.input_value("#q")=="Toronto-Dominion Bank (The)"
         elif k == "foodlicence":
             t.wait_for_selector("article")
             t.fill("#q", "Sydney")

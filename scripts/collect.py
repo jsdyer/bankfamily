@@ -1,4 +1,5 @@
 from source import *
+from branches import validate_institutions
 import csv, io
 
 KEY = "b27ec3ef-7338-4e76-a6fd-128339a92df5"
@@ -47,5 +48,6 @@ if __name__ == "__main__":
     missing = set(json.loads((ROOT / "web/aliases.json").read_text())["names"]) - names
     if missing:
         raise ValueError("Review trade name mapping " + str(missing))
+    validate_institutions(json.loads((ROOT / "web/branches.json").read_text()), rows)
     save("institutions.json", rows)
     status(seed, count=len(rows), source=URL, sha256=hashlib.sha256(raw).hexdigest())

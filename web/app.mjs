@@ -1,3 +1,4 @@
+import { diaryLink } from "./explore.mjs";
 import { find } from "./model.mjs";
 import { $, el, link, read, count } from "./ui.mjs";
 try {
@@ -63,6 +64,8 @@ try {
           "/contractpatterns/#" + new URLSearchParams({ q: r.name }),
         ),
       );
+      const diary = r.group === "Banks" && diaryLink(r.name);
+      if (diary) a.append(" · ", diary);
       card.append(a);
       $("results").append(card);
     }
@@ -75,7 +78,7 @@ try {
     draw();
   }
   document
-    .querySelectorAll("section button")
+    .querySelectorAll("#local-panel section button")
     .forEach(
       (b) =>
         (b.onclick = () =>

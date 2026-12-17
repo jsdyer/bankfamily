@@ -1,7 +1,7 @@
 {
   "id": "bankfamily",
   "title": "Bank Family",
-  "description": "Find the institution behind a Canadian banking name. Trace mergers, acquisitions, former names and past failures in Canada and the US.",
+  "description": "Find the institution behind a Canadian banking name. Trace bank history in Canada and the US or look up Canadian branch closures and moves.",
   "category": "money",
   "tags": [
     "banks",
@@ -18,6 +18,8 @@
     "bank failures",
     "bank mergers",
     "bank history",
+    "branch closures",
+    "branch relocations",
     "former names",
     "FDIC"
   ],
@@ -28,6 +30,6 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "OSFI institution names are checked weekly. Selected trade names are reviewed against CDIC separately. Historical changes and CDIC and FDIC failures use dated records."
+    "detail": "OSFI institution names are checked weekly. Selected trade names are reviewed against CDIC separately. Dated bank reports and notices supplement the history and CDIC and FDIC failure records."
   }
 }
