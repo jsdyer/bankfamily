@@ -49,3 +49,7 @@ export function savedCase(diary,story){
  return [...diary.notices.map(r=>({...r,pending:true})),...diary.records.map(r=>({...r,bank:diary.reports[r.report].bank,source:diary.reports[r.report]}))]
    .filter(r=>r.city===story.city&&r.province===story.province&&story.bank===r.bank)
 }
+export function changes(before,after){
+  const only=(a,b)=>a.filter(x=>!b.some(y=>y.city===x.city&&y.listing===x.listing))
+  return {added:only(after,before),missing:only(before,after)}
+}

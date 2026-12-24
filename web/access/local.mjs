@@ -9,7 +9,7 @@ export function local(known) {
    const list=results.filter(r=>(kind==='All'||kind===r.kind||(kind==='Changed'&&r.kind!=='Same'))&&
      (!term||r.id.includes(term)||[...r.before,...r.after].some(row=>(row.town+' '+row.address).toUpperCase().includes(term))))
    $('matches').replaceChildren()
-   $('found').textContent=list.length.toLocaleString('en-CA')+' routing pairs match'
+   $('found').textContent=list.length===1?'1 routing pair matches':list.length.toLocaleString('en-CA')+' routing pairs match'
    for(const item of list.slice(0,limit)){
      const card=node('div','');card.className='record'
      card.append(node('strong',item.id+(files.every(Boolean)?' · '+item.kind:'')))

@@ -27,3 +27,9 @@ test('keep proposals distinct from reported moves and closures',()=>{
  assert.equal(groups.flat().filter(r=>r.pending).length,1)
  assert.deepEqual(groups.at(-1).map(r=>r.kind),['moved','closed'])
 })
+import {changes} from '../web/access/model.mjs'
+test('directory differences detect an hours edit without treating a row reorder as a change',()=>{
+ const a={city:'Test',listing:'9 to 4'},b={city:'Test',listing:'9 to 5'},c={city:'Town',listing:'10 to 3'}
+ assert.deepEqual(changes([a,c],[c,a]),{added:[],missing:[]})
+ assert.deepEqual(changes([a,c],[c,b]),{added:[b],missing:[a]})
+})

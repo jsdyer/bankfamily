@@ -35,6 +35,50 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "Weekly OSFI name checks and selected credit union listings, with separately reviewed bank reports, municipal notices, CDIC and FDIC records."
+    "detail": "Weekly OSFI name checks and selected credit union listings, with separately reviewed bank reports, municipal notices, CDIC and FDIC records.",
+    "cadence": "Weekly checks for OSFI and selected credit unions. Branch closures reviewed separately.",
+    "probes": [
+      {
+        "url": "https://coolcode.ca/bankfamily/data/status.json",
+        "path": [
+          "checked_at"
+        ],
+        "label": "Source files checked",
+        "precision": "minute",
+        "count_at": {
+          "path": [
+            "count"
+          ],
+          "unit": "institutions"
+        }
+      },
+      {
+        "label": "Bank branch reports reviewed",
+        "url": "https://coolcode.ca/bankfamily/branches.json",
+        "path": [
+          "reviewed"
+        ],
+        "count_at": {
+          "path": [
+            "records"
+          ],
+          "unit": "reported branch changes",
+          "measure": "length"
+        }
+      },
+      {
+        "label": "Credit union listings checked",
+        "url": "https://coolcode.ca/bankfamily/access/status.json",
+        "path": [
+          "checked_at"
+        ],
+        "count_at": {
+          "path": [
+            "count"
+          ],
+          "unit": "listings"
+        }
+      }
+    ]
   }
 }

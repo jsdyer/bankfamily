@@ -1,4 +1,4 @@
-import {journey,savedCase} from './model.mjs'
+import {journey,savedCase,changes} from './model.mjs'
 import {local} from './local.mjs'
 import {$,el,link,read} from '../ui.mjs'
 
@@ -24,6 +24,19 @@ function show(diary,guide,locations,status){
       ? (story.local===story.city?'This list includes '+story.city+'.':'The highlighted listings are in Moncton, separate from the planned transfer to Riverview.')+' Confirm services directly.'
       : 'Browse a sample of three providers. We have no matching listing here for '+story.city+' in this selection. Other banking options may exist.'
     $('checked').textContent=edition.scope+' · '+edition.province+' · Last checked '+date(source.checked)+(status.pending.includes(key)?' · Refresh pending, showing the last successful capture.':'')
+    const previous=source.editions[Number($('version').value)-1]
+    const summary=el('div')
+    if(previous){
+      const {added,missing}=changes(previous.listings,edition.listings)
+      if(!added.length&&!missing.length)summary.append('Only the directory metadata changed.')
+      else {
+        summary.append(el('strong','Changed since '+date(previous.observed)))
+        for(const [label,rows] of [['New entry',added],['Previously listed',missing]])
+          for(const row of rows)summary.append(el('p',label+' · '+row.city+' · '+row.listing))
+        summary.append(el('p','Revised hours or spelling can change a listing. Verify the source before assuming a branch opened or closed.'))
+      }
+    }else summary.append(el('small','First saved edition. Select a later observation to see changes when available.'))
+    $('differences').replaceChildren(summary)
     $('locations').replaceChildren()
     const rows=[...edition.listings].sort((a,b)=>Number(b.city===story.local)-Number(a.city===story.local))
     for(const r of rows){

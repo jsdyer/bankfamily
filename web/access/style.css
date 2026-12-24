@@ -2,7 +2,7 @@
 nav{padding:18px 0;border-bottom:2px solid;color:#173251;margin-bottom:36px}nav a:first-child{margin-right:auto}
 h1,h2,h3{line-height:1.08;font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em;margin:.28em 0}h1{font-size:clamp(2.45rem,6vw,4.7rem)}h2{font-size:clamp(1.7rem,3.6vw,2.35rem)}
 a{color:#064b69;text-underline-offset:3px;font-weight:670}.skip{position:absolute;left:-999px}.skip:focus{left:2px;background:white}.eyebrow,#kind{font:700 .82rem/1.5 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#823d12}#kind{color:#fdd572}
-.tabs{gap:7px}.tabs button{background:#fffaf0;color:#1b304a;flex:1 1 122px;border:1px solid #a79e8e}.tabs button[aria-pressed=true],.tabs button:hover{background:#163c46;color:white}
+.tabs{gap:7px;margin-top:20px}.tabs button{background:#fffaf0;color:#1b304a;flex:1 1 122px;border:1px solid #a79e8e}.tabs button[aria-pressed=true],.tabs button:hover{background:#163c46;color:white}
 select,input,button{font:inherit;padding:10px;border:1px solid #758998;background:white;min-width:0;max-width:100%;border-radius:5px;color:inherit}
 input,select{display:block;width:100%;margin:6px 0 10px}button,summary{cursor:pointer;font-weight:650}button{background:#163c46;color:white;min-height:44px}button:hover{background:#256267}
 :focus-visible{outline:3px solid #e06920;outline-offset:3px}label{display:block;font-weight:650;min-width:0}label span,small{display:block;font-size:.91rem;font-weight:420}
@@ -24,3 +24,5 @@ section{margin:14px 0;min-width:0;overflow-wrap:anywhere;border-radius:12px;padd
 .record{margin:10px 0}.record p{margin:5px 0}#report,#found,#checked{font-weight:650}#compare{margin-bottom:48px}#compare details{padding-top:12px;border-top:1px solid #c1c9c8}
 #compare label span{overflow-wrap:anywhere}input[type=file]{font-size:.92rem}
 [hidden]{display:none!important}@media(max-width:720px){.panels,#locations{grid-template-columns:1fr}#route{grid-template-columns:1fr;gap:12px;margin-top:19px}#route div{padding:0 0 0 15px;border-top:0;border-left:2px solid #558c91}#route div:before{left:-10px;top:2px}.fields{grid-template-columns:1fr 1fr}nav{font-size:.91rem;gap:10px;margin-bottom:21px}nav a:first-child{width:100%}.tabs button{flex:1 1 115px}.top{gap:5px}#sources{gap:9px}#locations{gap:6px}}
+#differences{margin-top:16px;padding:12px 0 0;border-top:1px solid #c1c9c8}
+#differences p{margin:6px 0}
