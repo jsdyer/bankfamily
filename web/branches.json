@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-24",
   "banks": {
     "td": {
       "name": "Toronto-Dominion Bank (The)",
@@ -19,6 +19,10 @@
     "boc": {
       "name": "Bank of China (Canada)",
       "label": "Bank of China (Canada)"
+    },
+    "cibc": {
+      "name": "Canadian Imperial Bank of Commerce",
+      "label": "CIBC"
     }
   },
   "reports": {
@@ -677,6 +681,19 @@
       "destination": "1 Bank of China Way, Markham, ON",
       "resume": "2016-03-28",
       "reference": "https://www.bankofchina.com/ca/en/bocinfo/bi1/201511/t20151124_5972682.html"
+    },
+    {
+      "bank": "cibc",
+      "kind": "consolidation",
+      "issued": "2026-08-31",
+      "plan": "2027-04-15",
+      "address": "3155 Main Street",
+      "city": "Salisbury",
+      "province": "NB",
+      "destination": "720 Coverdale Road, Riverview, NB",
+      "reference": "https://locations.cibc.com/nb/salisbury/00094",
+      "followup": "https://salisburynb.ca/news-updates/",
+      "townNotice": true
     }
   ]
 }

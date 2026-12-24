@@ -92,7 +92,7 @@ with sync_playwright() as p:
             t.fill("#branch-query","absentvalue")
             assert "No records match" in t.inner_text("#branch-results")
             t.click("#notices")
-            assert t.locator("#branch-results article").count()==3
+            assert t.locator("#branch-results article").count()==4
             assert "Apr 29, 2017" in t.inner_text("#branch-results")
             assert not t.locator("#branch-results .closed").count()
             assert t.evaluate("document.documentElement.scrollWidth<=innerWidth+1"), width
@@ -112,6 +112,28 @@ with sync_playwright() as p:
             t.click('#branch-more a[href*="#q="]')
             t.wait_for_selector("#results article")
             assert t.input_value("#q")=="Toronto-Dominion Bank (The)"
+            t.goto(base+"access/")
+            t.wait_for_selector("#places button")
+            assert "Riverview" in t.inner_text("#route")
+            assert "Planned" in t.text_content("#kind")
+            t.fill("#km","12.5")
+            t.fill("#minutes","10")
+            assert "600 extra km and 8 extra hours" in t.inner_text("#impact")
+            t.click('[data-key="teulon"]')
+            assert t.input_value("#km")==""
+            assert t.input_value("#company")=="access"
+            assert "Selkirk" in t.inner_text("#route")
+            assert t.evaluate("document.documentElement.scrollWidth<=innerWidth+1"),width
+            t.click('[data-key="saint-john"]')
+            assert "Westmorland" in t.inner_text("#timeline")
+            for key in ["before","after"]:
+                t.set_input_files("#"+key,dict(name=key+".txt",mimeType="text/plain",buffer=b"CITY, NB\n001000094 00094-010 EXAMPLE "+key.encode()))
+            t.wait_for_selector(".record")
+            t.wait_for_function("document.querySelector('#report').textContent.includes('Edited 1')")
+            assert "EXAMPLE after" in t.inner_text("#matches")
+            t.click("#reset")
+            assert t.locator("#find").is_hidden()
+            assert t.evaluate("document.documentElement.scrollWidth<=innerWidth+1"),width
         elif k == "foodlicence":
             t.wait_for_selector("article")
             t.fill("#q", "Sydney")

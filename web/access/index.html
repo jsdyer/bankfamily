@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Where does banking move after a branch closes? · Bank Family</title>
+<meta name="description" content="Follow a Canadian branch notice, trace the receiving location, explore selected credit unions or compare two Payments Canada geographic lists locally.">
+<link rel="canonical" href="https://coolcode.ca/bankfamily/access/"><link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
+</head>
+<body data-tool-id="bankfamily"><a class="skip" href="#main">Skip to the tracker</a>
+<nav><a href="../">← Bank Family</a><a href="../?view=branches">Branch diary</a><a href="#compare">Compare directories</a></nav>
+<main id="main">
+<div class="eyebrow">In-person banking &nbsp; / &nbsp; Community records</div>
+<h1>After a branch closes</h1>
+<p>Where does an account move? Check the notice, follow the evidence and see which other counters are listed.</p>
+<small>By Jeffrey Dyer · <a href="/about/#our-commitments">How CoolCode works</a></small>
+<p id="status" role="status">Opening the records…</p>
+<div id="app" hidden>
+<div class="tabs" id="places" role="group" aria-label="Featured places"></div>
+<section id="story" aria-live="polite">
+<div class="top"><span id="kind"></span><a id="link">Link to case</a></div>
+<div id="route"></div><p id="context"></p><div id="sources"></div></section>
+<div class="panels"><section class="paper">
+<h2>What’s confirmed?</h2><div id="timeline"></div><p id="limit"></p>
+<a id="diary">Open the evidence in Branch Diary</a>
+</section><section class="paper">
+<h2>Your travel estimate</h2><p>Enter the added distance and time in one direction. Compare the same number of visits per month.</p>
+<div class="fields"><label>Extra km<input type="number" step="any" min="0" max="5000" id="km" placeholder="km"></label>
+<label>Extra minutes<input type="number" step="any" min="0" max="5000" id="minutes" placeholder="min"></label>
+<label>Visits / month<input type="number" step="1" min="0" max="5000" id="trips" value="2"></label></div>
+<output id="impact" aria-live="polite">The annual estimate includes the return trip.</output>
+<small>These inputs stay in your browser. Changing the community clears the travel estimate.</small></section></div>
+<section class="paper" id="other">
+<div class="eyebrow">Selected credit unions</div><h2>Is there another counter?</h2>
+<p id="local"></p><div class="panels"><label>Directory<select id="company"></select></label><label>Saved observation<select id="version"></select></label></div>
+<p id="checked"></p><div id="locations"></div>
+<p>Each entry shows a published location or weekday listing. Hours can change. A credit union may require membership. It cannot take over a bank account just because the branch is nearby.</p>
+<a id="official">Check the provider’s current listings</a> · <a href="locations.json">Saved observations</a></section>
+</div>
+<section id="compare" class="paper">
+<div class="eyebrow">Bring two editions / private comparison</div>
+<h2>What changed in the routing list?</h2>
+<p>Keep a copy of the <a href="https://www.payments.ca/payment-resources/directories?field_directory_type=11">Payments Canada geographic list</a> this week and another later. Pick two PDFs of the same type, or two text exports with the original headings. You can search one edition on its own.</p>
+<div class="panels">
+<label>Earlier list<input type="file" id="before" accept=".pdf,.txt"><span id="first"></span></label>
+<label>Later list<input type="file" id="after" accept=".pdf,.txt"><span id="second"></span></label>
+</div>
+<p id="report" role="status"></p>
+<div id="find" hidden>
+<div class="panels"><label>Town, transit or street<input id="search" type="search" placeholder="Try Salisbury or 00094-010"></label><label>Change<select id="show"><option>All</option><option>Changed</option><option>Added</option><option>Removed</option><option>Edited</option><option>Same</option></select></label></div>
+<p id="found" role="status"></p><div id="matches"></div>
+<button id="more" hidden>Show more</button></div>
+<button id="reset">Clear local files</button>
+<p>Only the files you select are read, on this device. No uploads or storage. Use public directories only. A routing change can be administrative, and multiple rows can represent one address. Neither a deletion nor a new row proves a closure or opening.</p>
+<details><summary>Sources, coverage and matching</summary>
+<p>Payments Canada publishes geographic lists for banks, credit unions and trust companies. No routing lists are hosted here. The December 18, 2026 review keeps only file identifiers and checksums. Compare the same category and geographic coverage. File dates are read from the names when available.</p>
+<p>The comparison groups records by the electronic and paper routing numbers, preserving leading zeros. If a paper number is absent it stays blank. An edit can be as small as a punctuation or formatting change. Scans and other layouts may fail. Confirm every match against the original PDF.</p>
+<p>Staffed banking access needs separate evidence, including bank and municipal notices. A branch announcement stays proposed until a subsequent source confirms the outcome. <a href="https://www.canada.ca/en/financial-consumer-agency/services/banking/branch-closures.html">FCAC guide</a> · <a href="https://www.payments.ca/legal">Payments Canada terms</a> · <a href="guide.json">Review notes</a> · <a href="vendor/LICENSE">PDF.js licence</a></p>
+</details></section></main></body></html>

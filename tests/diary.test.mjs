@@ -9,7 +9,7 @@ const notice=entries(data,true);
 
 test('completed events and proposals are disjoint',()=>{
   assert.equal(done.length,78);
-  assert.equal(notice.length,3);
+  assert.equal(notice.length,4);
   assert.ok(notice.every(r=>r.issued && !r.report && !r.effective));
   assert.deepEqual(done.filter(r=>r.effective).map(r=>r.effective),['2025-11-07']);
   assert.equal(filter(done,{query:'Rocanville'})[0].plan,'2025-08-22');

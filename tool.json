@@ -1,7 +1,7 @@
 {
   "id": "bankfamily",
   "title": "Bank Family",
-  "description": "Find the institution behind a Canadian banking name. Trace bank history in Canada and the US or look up Canadian branch closures and moves.",
+  "description": "Trace Canadian banking names, mergers and failures. Explore closures, proposed moves and local alternatives, or compare branch directories privately.",
   "category": "money",
   "tags": [
     "banks",
@@ -21,7 +21,12 @@
     "branch closures",
     "branch relocations",
     "former names",
-    "FDIC"
+    "FDIC",
+    "credit union",
+    "last bank branch",
+    "banking access",
+    "branch transit numbers",
+    "Salisbury"
   ],
   "icon": "badge-check",
   "url": "/bankfamily/",
@@ -30,6 +35,6 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "OSFI institution names are checked weekly. Selected trade names are reviewed against CDIC separately. Dated bank reports and notices supplement the history and CDIC and FDIC failure records."
+    "detail": "Weekly OSFI name checks and selected credit union listings, with separately reviewed bank reports, municipal notices, CDIC and FDIC records."
   }
 }

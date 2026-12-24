@@ -1,0 +1,107 @@
+{
+  "access": {
+    "checked": "2026-12-24T08:25:48+00:00",
+    "editions": [
+      {
+        "listings": [
+          {
+            "city": "Amaranth",
+            "listing": "Monday to Friday 9:30 – 4:30"
+          },
+          {
+            "city": "Arborg",
+            "listing": "Monday to Friday 9:30 – 4:30"
+          },
+          {
+            "city": "Ashern",
+            "listing": "Monday to Friday 9:30 – 4:30"
+          },
+          {
+            "city": "Eriksdale",
+            "listing": "Monday to Friday 9:30 – 4:30"
+          },
+          {
+            "city": "Fisher Branch",
+            "listing": "Monday to Friday 9:30 – 4:30"
+          },
+          {
+            "city": "Gimli",
+            "listing": "Monday to Friday 9:30 – 4:30"
+          },
+          {
+            "city": "Riverton",
+            "listing": "Monday to Friday 9:30 – 4:30"
+          },
+          {
+            "city": "Selkirk",
+            "listing": "Monday to Friday 9:30 – 5:00"
+          },
+          {
+            "city": "Stonewall",
+            "listing": "Monday to Friday 9:30 – 5:00"
+          },
+          {
+            "city": "Teulon",
+            "listing": "Monday to Friday 9:30 – 4:30"
+          }
+        ],
+        "name": "Access Credit Union",
+        "observed": "2026-12-24T08:25:48+00:00",
+        "province": "MB",
+        "scope": "Interlake region",
+        "sha256": "86f5cc5c7d95795070a87ae36f252704a78bea210c926ba41a01dcd4b9351818",
+        "url": "https://www.accesscu.ca/en/contact"
+      }
+    ]
+  },
+  "conexus": {
+    "checked": "2026-12-24T08:25:49+00:00",
+    "editions": [
+      {
+        "listings": [
+          {
+            "city": "Rocanville",
+            "listing": "123 Ellice St."
+          }
+        ],
+        "name": "Conexus Credit Union",
+        "observed": "2026-12-24T08:25:49+00:00",
+        "province": "SK",
+        "scope": "Rocanville branch",
+        "sha256": "28c9252db2f3a426a713a7e12e3feead9e4acd7954f3afb774b26ee3f4a047b1",
+        "url": "https://www.conexus.ca/branch-locator/rocanville-branch"
+      }
+    ]
+  },
+  "omista": {
+    "checked": "2026-12-24T08:25:48+00:00",
+    "editions": [
+      {
+        "listings": [
+          {
+            "city": "Fredericton",
+            "listing": "444 Aberdeen Street"
+          },
+          {
+            "city": "Moncton",
+            "listing": "1192 Mountain Road"
+          },
+          {
+            "city": "Moncton",
+            "listing": "1199 Main Street"
+          },
+          {
+            "city": "Oromocto",
+            "listing": "6-2 Gateway Drive"
+          }
+        ],
+        "name": "OMISTA Credit Union",
+        "observed": "2026-12-24T08:25:48+00:00",
+        "province": "NB",
+        "scope": "Published All Locations list",
+        "sha256": "009067fef6a362232034187edef810d7fe12f1b24c39095f539a83f152fabd10",
+        "url": "https://www.omista.com/find-branch"
+      }
+    ]
+  }
+}

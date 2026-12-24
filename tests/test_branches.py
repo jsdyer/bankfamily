@@ -19,7 +19,7 @@ class BranchEvidence(unittest.TestCase):
         self.assertEqual(sum(r['kind']=='moved' for r in records),11)
         self.assertEqual(sum('plan' in r for r in records),4)
         self.assertEqual(sum('effective' in r for r in records),1)
-        self.assertEqual(len(self.data['notices']),3)
+        self.assertEqual(len(self.data['notices']),4)
         records.append(dict(report='td25',kind='closed',city='Sample',province='ON',address='123 Test'))
         with self.assertRaisesRegex(ValueError,'count'):
             validate(self.data)

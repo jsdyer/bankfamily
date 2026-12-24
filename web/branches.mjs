@@ -31,8 +31,11 @@ function card(r) {
     where.append(el('p','Proposed destination · '+r.destination,'branch-destination'));
     if (r.resume) where.append(el('p','Service proposed from '+day(r.resume),'note'));
     evidence.append(el('strong','Planned for '+day(r.plan)),
-      link('Bank notice · '+day(r.issued)+'',r.reference));
+      link(r.townNotice?'Bank notice':'Bank notice · '+day(r.issued),r.reference));
+    if(r.townNotice) evidence.append(link('Town notice · '+day(r.issued),r.followup));
   }
+  if(['Salisbury','Teulon','Rocanville','Saint John','Dresden'].includes(r.city))
+    evidence.append(link('Explore the local evidence →','./access/#case='+r.city.toLowerCase().replaceAll(' ','-')));
   item.append(timing,where,evidence);
   return item;
 }

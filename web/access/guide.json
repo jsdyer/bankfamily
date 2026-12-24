@@ -1,0 +1,77 @@
+{
+  "checked": "2026-12-24",
+  "directory": "https://www.payments.ca/payment-resources/directories?field_directory_type=11",
+  "files": [
+    {
+      "name": "2026-12-18-Banks_Geographic_List.pdf",
+      "digest": "5b24556498c62a52c4968f1ceb8ea8025d07e1ef803609cb414887a7c2432404"
+    },
+    {
+      "name": "2026-12-18-Credit_Union_Caisse_Populaires_Geographic_List.pdf",
+      "digest": "6666e473eb1ea947b278f71f72a20ec68b6bf75f035e530b1e68b83548d7362b"
+    },
+    {
+      "name": "2026-12-18-Trust_Companies_Geographic_List.pdf",
+      "digest": "2d715b0e8062e4bdf81ebd6a837384e1901ced05e11e1def897a8cce0339f189"
+    }
+  ],
+  "sourceDate": "2026-12-18",
+  "cases": [
+    {
+      "id": "salisbury",
+      "city": "Salisbury",
+      "bank": "cibc",
+      "province": "NB",
+      "origin": "00094",
+      "target": "00794",
+      "next": "Riverview",
+      "links": [
+        [
+          "Receiving branch",
+          "https://locations.cibc.com/nb/riverview/00794"
+        ]
+      ],
+      "addresses": [
+        "3155 Main Street"
+      ],
+      "check": "omista",
+      "local": "Moncton",
+      "note": "CIBC lists a 1 pm closing time on April 15, 2027 and a transfer to Riverview Mall. The town reported the plan on August 31, 2026. The receiving branch lists full service. Neither source establishes that all local service will disappear.",
+      "finding": "The December 18 geographic lists show the CIBC transit under Salisbury. We found no credit union or trust listing under that town heading. A postal heading is not a survey of staffed counters."
+    },
+    {
+      "id": "rocanville",
+      "bank": "td",
+      "city": "Rocanville",
+      "province": "SK",
+      "next": "Yorkton",
+      "check": "conexus",
+      "local": "Rocanville",
+      "note": "TD directed customers to Yorkton. Conexus also lists a branch on Ellice Street in Rocanville. A customer would need to arrange separate service there."
+    },
+    {
+      "id": "teulon",
+      "bank": "td",
+      "city": "Teulon",
+      "province": "MB",
+      "next": "Selkirk",
+      "check": "access",
+      "local": "Teulon",
+      "note": "Local reporting identified Selkirk as the receiving community. Access Credit Union also lists Teulon among its Interlake locations."
+    },
+    {
+      "id": "dresden",
+      "bank": "td",
+      "city": "Dresden",
+      "province": "ON",
+      "note": "The local follow-up describes plans for a youth and community centre at the former branch. It gives no confirmed location for another banking counter."
+    },
+    {
+      "id": "saint-john",
+      "bank": "rbc",
+      "city": "Saint John",
+      "province": "NB",
+      "note": "The same bank reported both a move and a closure in this city during one fiscal year. Count them separately."
+    }
+  ]
+}

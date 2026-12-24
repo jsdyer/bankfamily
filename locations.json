@@ -1,0 +1,5 @@
+{
+  "omista":{"name":"OMISTA Credit Union","url":"https://www.omista.com/find-branch","province":"NB","minimum":3,"scope":"Published All Locations list"},
+  "access":{"name":"Access Credit Union","url":"https://www.accesscu.ca/en/contact","province":"MB","minimum":7,"scope":"Interlake region"},
+  "conexus":{"name":"Conexus Credit Union","url":"https://www.conexus.ca/branch-locator/rocanville-branch","province":"SK","minimum":1,"scope":"Rocanville branch"}
+}
